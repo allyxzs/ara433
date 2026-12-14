@@ -1,0 +1,7 @@
+*.go linguist-language=Go
+*.mod linguist-language=Go
+bin/ara433 linguist-language=Shell
+tools/*.py linguist-language=Python
+assets/*.svg linguist-generated=true
+*.gif linguist-generated=true
+*.png linguist-generated=true
