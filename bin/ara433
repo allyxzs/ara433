@@ -1,0 +1,11 @@
+#!/bin/sh
+# Lançador do ARA 433 — compila o binário Go na primeira chamada
+# (e quando o código muda) e executa a partir do diretório atual,
+# para caminhos relativos de `scan <pasta>` continuarem valendo.
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BIN="$ROOT/bin/.ara433-bin"
+if [ ! -x "$BIN" ] || [ -n "$(find "$ROOT" -maxdepth 1 -name '*.go' -newer "$BIN" -print -quit)" ]; then
+  (cd "$ROOT" && go build -o "$BIN" .)
+fi
+exec "$BIN" "$@"
