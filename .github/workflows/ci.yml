@@ -1,0 +1,22 @@
+name: ARA 433 Inventário CI
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.22'
+      - name: Vet e testes
+        run: |
+          go vet ./...
+          go test ./... -count=1 -v
+      - name: Demo determinística
+        run: |
+          chmod +x bin/ara433
+          ./bin/ara433 demo
+      - name: Gráfico byte a byte
+        run: |
+          ./bin/ara433 grafico /tmp/ara433-grafico.svg
+          diff assets/grafico.svg /tmp/ara433-grafico.svg
