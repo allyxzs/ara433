@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="200" viewBox="0 0 820 200" role="img">
+<title>ARA 433 — Inventário</title>
+<rect width="820" height="200" fill="#2e2118"/>
+<rect x="150" y="18" width="520" height="164" rx="6" fill="#5a3d24" stroke="#3a2716" stroke-width="4"/>
+<rect x="150" y="18" width="520" height="14" fill="#6d4a2c"/>
+<rect x="182" y="46" width="456" height="104" rx="4" fill="#6b472a" stroke="#402a17" stroke-width="2"/>
+<rect x="192" y="56" width="436" height="84" rx="3" fill="none" stroke="#7d5636"/>
+<rect x="286" y="60" width="248" height="52" fill="#f3ead2" stroke="#8a6d2a" stroke-width="2"/>
+<text x="410" y="80" text-anchor="middle" font-family="Georgia,serif" font-size="11" letter-spacing="4" fill="#7a6742">ARQUIVO DE MUSEU</text>
+<text x="410" y="104" text-anchor="middle" font-family="Georgia,serif" font-size="24" letter-spacing="3" fill="#3a2c18">ARA 433 · INVENTÁRIO</text>
+<rect x="378" y="126" width="64" height="13" rx="6" fill="#c9a24b" stroke="#8a6d2a" stroke-width="2"/>
+<g transform="rotate(-8 592 132)"><rect x="528" y="118" width="128" height="28" fill="none" stroke="#a83a2e" stroke-width="2.5" rx="3"/><text x="592" y="137" text-anchor="middle" font-family="monospace" font-size="12" letter-spacing="1" fill="#c8553f">FICHADO</text></g>
+<text x="410" y="172" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="15" fill="#e8d9b8">cada componente, com sua ficha</text>
+</svg>

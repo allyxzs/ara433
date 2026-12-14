@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img">
+<title>ARA 433 Inventário — gavetas por ecossistema</title>
+<rect width="820" height="460" fill="#2e2118"/>
+<rect x="36" y="24" width="748" height="412" rx="6" fill="#5a3d24" stroke="#3a2716" stroke-width="4"/>
+<rect x="36" y="24" width="748" height="14" fill="#6d4a2c"/>
+<rect x="250" y="46" width="320" height="40" rx="4" fill="#c9a24b" stroke="#8a6d2a" stroke-width="2"/>
+<text x="410" y="72" text-anchor="middle" font-family="Georgia,serif" font-size="19" letter-spacing="3" fill="#3a2c10">ARQUIVO · ARA 433</text>
+<text x="410" y="108" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#e8d9b8">colecao-exemplo — 19 componentes fichados · 10 diretos · 5 transitivos · 4 de origem desconhecida</text>
+<rect x="64" y="128" width="692" height="58" rx="4" fill="#6b472a" stroke="#402a17" stroke-width="2"/>
+<rect x="74" y="138" width="672" height="38" rx="3" fill="none" stroke="#7d5636" stroke-width="1"/>
+<rect x="92" y="142" width="118" height="30" fill="#f3ead2" stroke="#8a6d2a"/>
+<text x="151" y="162" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="#3a2c18">npm · 8</text>
+<rect x="232" y="148" width="430.0" height="18" fill="#e5d7b4"/>
+<rect x="232" y="148" width="376.2" height="18" fill="#4c7245"/>
+<text x="672.0" y="162" font-family="monospace" font-size="13" fill="#f3ead2">licença 7/8</text>
+<rect x="688" y="152" width="44" height="10" rx="5" fill="#c9a24b" stroke="#8a6d2a"/>
+<rect x="64" y="198" width="692" height="58" rx="4" fill="#6b472a" stroke="#402a17" stroke-width="2"/>
+<rect x="74" y="208" width="672" height="38" rx="3" fill="none" stroke="#7d5636" stroke-width="1"/>
+<rect x="92" y="212" width="118" height="30" fill="#f3ead2" stroke="#8a6d2a"/>
+<text x="151" y="232" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="#3a2c18">Go · 3</text>
+<rect x="232" y="218" width="161.2" height="18" fill="#e5d7b4"/>
+<rect x="232" y="218" width="0.0" height="18" fill="#4c7245"/>
+<text x="403.2" y="232" font-family="monospace" font-size="13" fill="#f3ead2">licença 0/3</text>
+<rect x="688" y="222" width="44" height="10" rx="5" fill="#c9a24b" stroke="#8a6d2a"/>
+<rect x="64" y="268" width="692" height="58" rx="4" fill="#6b472a" stroke="#402a17" stroke-width="2"/>
+<rect x="74" y="278" width="672" height="38" rx="3" fill="none" stroke="#7d5636" stroke-width="1"/>
+<rect x="92" y="282" width="118" height="30" fill="#f3ead2" stroke="#8a6d2a"/>
+<text x="151" y="302" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="#3a2c18">PyPI · 4</text>
+<rect x="232" y="288" width="215.0" height="18" fill="#e5d7b4"/>
+<rect x="232" y="288" width="0.0" height="18" fill="#4c7245"/>
+<text x="457.0" y="302" font-family="monospace" font-size="13" fill="#f3ead2">licença 0/4</text>
+<rect x="688" y="292" width="44" height="10" rx="5" fill="#c9a24b" stroke="#8a6d2a"/>
+<rect x="64" y="338" width="692" height="58" rx="4" fill="#6b472a" stroke="#402a17" stroke-width="2"/>
+<rect x="74" y="348" width="672" height="38" rx="3" fill="none" stroke="#7d5636" stroke-width="1"/>
+<rect x="92" y="352" width="118" height="30" fill="#f3ead2" stroke="#8a6d2a"/>
+<text x="151" y="372" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="#3a2c18">Cargo · 4</text>
+<rect x="232" y="358" width="215.0" height="18" fill="#e5d7b4"/>
+<rect x="232" y="358" width="0.0" height="18" fill="#4c7245"/>
+<text x="457.0" y="372" font-family="monospace" font-size="13" fill="#f3ead2">licença 0/4</text>
+<rect x="688" y="362" width="44" height="10" rx="5" fill="#c9a24b" stroke="#8a6d2a"/>
+<text x="64" y="424" font-family="Georgia,serif" font-size="14" fill="#e8d9b8">versão fixa 17/19 · fichas completas 36.84% · sem licença declarada 12</text>
+<g transform="rotate(-8 700 408)"><rect x="618" y="390" width="164" height="34" fill="none" stroke="#a83a2e" stroke-width="2.5" rx="3"/><text x="700" y="412" text-anchor="middle" font-family="monospace" font-size="13" letter-spacing="1" fill="#c8553f">PROCEDÊNCIA A CONFERIR</text></g>
+</svg>
